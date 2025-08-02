@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-P-S</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="container1">
+            <div style="display: flex; gap: 120px; align-items: center;">
+                <p style="font-size: 25px;">You =></p>
+                <button onclick="solve('r')"><img src="image/image copy 3.png" alt=""></button>
+                <button onclick="solve('p')"><img src="image/image copy 2.png" alt=""></button>
+                <button onclick="solve('s')"><img src="image/image copy.png" alt=""></button>
+            </div>
+            <div style="display: flex; flex-direction: row; gap: 100px;">
+                <div style="display: flex; align-items: center; flex-direction: column;">
+                    <p>your point</p>
+                    <p class="Upoint">0</p>
+                </div>
+                <div style="display: flex; align-items: center; flex-direction: column;">
+                    <p>Computer point</p>
+                    <p class="Rpoint">0</p>
+                </div>
+            </div>
+            <div class="point">...</div>
+            <div style="display: flex; gap: 120px; align-items: center;">
+                <p style="font-size: 25px;">Computer =></p>
+                <button class="opt"><img src="image/image copy 3.png" alt=""></button>
+                <button class="opt"><img src="image/image copy 2.png" alt=""></button>
+                <button class="opt"><img src="image/image copy.png" alt=""></button>
+            </div>
+        </div>
+        <div style="overflow: scroll; margin: 60px;">
+            <table style="color: white;">
+                <tr>
+                    <th>S.No</th>
+                    <th>User</th>
+                    <th>Computer</th>
+                    <th>Winner</th>
+                </tr>
+                <tr>
+                    <td id="s"></td>
+                    <td id="u"></td>
+                    <td id="c"></td>
+                    <td id="w"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
